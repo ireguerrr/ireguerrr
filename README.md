@@ -23,8 +23,8 @@ I'm currently strengthening my **software development and engineering skills**, 
 
 > Completed | DAM project
 
-- **Problem:** Prices can feel disconnected from the time and effort required to earn money.
-- **Solution:** A personal finance application that translates prices into working hours to encourage more conscious spending decisions.
+- **Problem:** prices can feel disconnected from the time and effort required to earn money.
+- **Solution:** a personal finance application that translates prices into working hours to encourage more conscious spending decisions.
 
 **Stack**
 
@@ -38,8 +38,8 @@ I'm currently strengthening my **software development and engineering skills**, 
 
 > In development | Personal project
 
-- **Concept:** Rethinking the traditional professional portfolio through interactive storytelling.
-- **Approach:** A scroll-driven experience connecting Psychology, Design, Technology and AI through illustrated worlds and interactive discoveries.
+- **Concept:** rethinking the traditional professional portfolio through interactive storytelling.
+- **Approach:** a scroll-driven experience connecting Psychology, Design, Technology and AI through illustrated worlds and interactive discoveries.
 
 **Stack**
 
