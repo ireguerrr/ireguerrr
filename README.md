@@ -19,7 +19,7 @@ I'm currently strengthening my **software development and engineering skills**, 
 
 ## 📂 Featured projects
 
-### ⏳ 01 | Timpact
+### ⏳ 01 | [Timpact](https://github.com/ireguerrr/Timpact)
 
 > Completed | DAM project
 
