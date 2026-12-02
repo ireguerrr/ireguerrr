@@ -5,6 +5,10 @@
   <p>
     <a href="https://www.linkedin.com/in/ireneguerr/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-8B1A2B?style=for-the-badge"></a>
     &nbsp;
+<a href="https://github.com/ireguerrr/ireguerrr/blob/main/CV_Irene_Guerrero_Recio.pdf">
+  <img alt="CV / Resume" src="https://img.shields.io/badge/CV%20%2F%20Resume-8B1A2B?style=for-the-badge">
+</a>
+&nbsp;
     <img alt="Portfolio in development" src="https://img.shields.io/badge/Portfolio-In%20development-D16014?style=for-the-badge">
     &nbsp;
     <a href="mailto:ireguerrr@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-8B1A2B?style=for-the-badge"></a>
